@@ -1,4 +1,4 @@
-{A,B,C,D,F,H,I,J,K,M,S→ʟVARS
+{A,B,C,D,F,H,I,J,K,M,S→ʟTEMPV
 15→F
 FnOff 
 AxesOff
@@ -105,10 +105,10 @@ Text(10,27,"HIGH SCORES
 1→C
 For(A,1,5
 int(ʟSNHS(A→H
-3→dim(ʟNAME
-int(100fPart(ʟSNHS(A→ʟNAME(1
-int(100fPart(100fPart(ʟSNHS(A→ʟNAME(2
-int(100fPart(100fPart(100fPart(ʟSNHS(A→ʟNAME(3
+3→dim(ʟTEMPN
+int(100fPart(ʟSNHS(A→ʟTEMPN(1
+int(100fPart(100fPart(ʟSNHS(A→ʟTEMPN(2
+int(100fPart(100fPart(100fPart(ʟSNHS(A→ʟTEMPN(3
 If A≠1:Then
 If H≠int(ʟSNHS(A-1:C+1→C
 End
@@ -118,8 +118,8 @@ Text(A*7+12,25,H
 "?
 For(B,1,3
 Ans→Str0
-If ʟNAME(B)=0:27→ʟNAME(B
-Str0+sub("ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789",ʟNAME(B),1
+If ʟTEMPN(B)=0:27→ʟTEMPN(B
+Str0+sub("ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789",ʟTEMPN(B),1
 End
 sub(Ans,2,length(Ans)-1→Str0
 Text(A*7+12,63,Str0
@@ -141,10 +141,10 @@ Disp "LETTERS LONG
 Pause 
 Goto IN
 Else
-DelVar ʟNAME
+DelVar ʟTEMPN
 For(A,1,length(Str0
-inString("ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789",sub(Str0,A,1→ʟNAME(A
-If ʟNAME(A)=0:Then
+inString("ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789",sub(Str0,A,1→ʟTEMPN(A
+If ʟTEMPN(A)=0:Then
 Disp "YOU CAN ONLY
 Disp "USE LETTERS OR
 Disp "DIGITS
@@ -152,15 +152,15 @@ Pause
 Goto IN
 End
 End
-If dim(ʟNAME)<3:Then
-For(A,dim(ʟNAME)+1,3
-27→ʟNAME(A
+If dim(ʟTEMPN)<3:Then
+For(A,dim(ʟTEMPN)+1,3
+27→ʟTEMPN(A
 End
 End
 For(A,1,5
 If fPart(ʟSNHS(A))=0:Then
 For(I,1,3
-ʟNAME(I)/(100^I)+ʟSNHS(A→ʟSNHS(A
+ʟTEMPN(I)/(100^I)+ʟSNHS(A→ʟSNHS(A
 End
 End
 End
@@ -168,18 +168,18 @@ End
 0→S
 Goto H
 End
-ʟVARS(1→A
-ʟVARS(2→B
-ʟVARS(3→C
-ʟVARS(4→D
-ʟVARS(5→F
-ʟVARS(6→H
-ʟVARS(7→I
-ʟVARS(8→J
-ʟVARS(9→K
-ʟVARS(11→S
-DelVar ʟNAME
-DelVar ʟVARS
+ʟTEMPV(1→A
+ʟTEMPV(2→B
+ʟTEMPV(3→C
+ʟTEMPV(4→D
+ʟTEMPV(5→F
+ʟTEMPV(6→H
+ʟTEMPV(7→I
+ʟTEMPV(8→J
+ʟTEMPV(9→K
+ʟTEMPV(11→S
+DelVar ʟTEMPN
+DelVar ʟTEMPV
 DelVar Str0
 AxesOn
 Disp "FINAL SCORE:
