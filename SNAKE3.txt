@@ -13,16 +13,15 @@ Text(55,24,"TIM BAXENDALE
 Pause 
 ClrDraw
 {8.4,8.3,8.2→ʟS
-3→S
+dim(ʟS→S
 0→I
 randInt(1,4→D
 26(D=1)+24(D=2)+34(D=3)+25(D=4→D
 0→M
 randInt(1,16→ʟS(1
-ʟS(1)+randInt(1,8)/10→ʟS(1
+randInt(1,8)/10+ʟS(1→ʟS(1
 1→C
 While 1
-S→dim(ʟS
 D→K
 getKey→D
 If D=105:Then
@@ -42,7 +41,7 @@ int(ʟS(1→X
 10fPart(ʟS(1→Y
 ʟS(1→A
 9→ʟS(1
-If max(ʟS=A:Then
+If sum(ʟS=A:Then
 Goto D
 Else
 A→ʟS(1
@@ -57,11 +56,12 @@ End
 If C≥F and I=0:Then
 1→C
 randInt(1,16→I
-(randInt(1,8)/10)+I→I
+randInt(1,8)/10+I→I
 Output(10fPart(I),int(I),"*
 Else
 C+1→C
 End
+S→dim(ʟS
 End
 Lbl P
 K→D
